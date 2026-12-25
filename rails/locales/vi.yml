@@ -52,7 +52,7 @@ vi:
         title: 'Ứng dụng: %{name}'
         application_id: 'UID:'
         secret: 'Secret:'
-        secret_hashed: 'Secret mã hóa'
+        secret_hashed: 'Secret đã được băm'
         scopes: 'Scopes:'
         confidential: 'Bí mật:'
         callback_urls: 'Callback URL:'
@@ -87,15 +87,15 @@ vi:
     errors:
       messages:
         invalid_request:
-          unknown: 'Yêu cầu thiếu một tham số cần thiết, bao gồm một giá trị tham số không được hỗ trợ, hoặc bị sai lệch.'
+          unknown: 'Yêu cầu thiếu một tham số cần thiết, bao gồm một giá trị tham số không được hỗ trợ, hoặc sai định dạng.'
           missing_param: 'Thiếu tham số cần thiết: %{value}.'
           request_not_authorized: 'Yêu cầu cần được ủy quyền. Tham số cần thiết để ủy quyền yêu cầu bị thiếu hoặc không hợp lệ.'
-        invalid_redirect_uri: "URI chuyển hướng được yêu cầu bị sai lệch hoặc không khớp với URI chuyển hướng của client."
+        invalid_redirect_uri: "URI chuyển hướng được yêu cầu sai định dạng hoặc không khớp với URI chuyển hướng của client."
         unauthorized_client: 'Client không được ủy quyền để thực hiện yêu cầu này bằng phương pháp này.'
         access_denied: 'Chủ sở hữu tài nguyên hoặc máy chủ ủy quyền đã từ chối yêu cầu.'
-        invalid_scope: 'Phạm vi yêu cầu không hợp lệ, không xác định hoặc bị sai lệch.'
-        invalid_code_challenge_method: 'Phương thức code challenge phải là chuỗi ký tự thuần hoặc S256.'
-        server_error: 'Máy chủ ủy quyền gặp điều kiện không mong đợi và đã ngăn chặn không thể thực hiện yêu cầu.'
+        invalid_scope: 'Scope được yêu cầu không hợp lệ, không xác định hoặc sai định dạng.'
+        invalid_code_challenge_method: 'Phương thức code challenge phải là plain hoặc S256.'
+        server_error: 'Máy chủ ủy quyền gặp sự cố không mong đợi nên không thể thực hiện yêu cầu.'
         temporarily_unavailable: 'Máy chủ ủy quyền hiện không thể xử lý yêu cầu do tình trạng quá tải tạm thời hoặc bảo trì máy chủ.'
         credential_flow_not_configured: 'Luồng xác thực bằng mật khẩu của chủ sở hữu tài nguyên thất bại do Doorkeeper.configure.resource_owner_from_credentials chưa được cấu hình.'
         resource_owner_authenticator_not_configured: 'Tìm chủ sở hữu tài nguyên thất bại do Doorkeeper.configure.resource_owner_authenticator chưa được cấu hình.'
